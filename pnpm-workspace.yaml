@@ -9,12 +9,12 @@ onlyBuiltDependencies:
 # every dependency section. A single-minor range (`^X.Y.0`) preserves core's
 # single-copy guarantee: @sigx/reactivity keeps reactive state in module-local
 # variables, so a second copy silently splits core's singletons (topic
-# registry, DI app-context token, `instanceof` identity). `catalog:` resolves
-# here in peerDeps/devDeps; `pnpm pack` rewrites it to the concrete range in
-# the published manifest.
+# registry, DI app-context token, `instanceof` identity). This is what the repo
+# builds and tests against. The published peer ranges are written out in the
+# package manifests (`^1.0.0`); `pnpm sync:core` maintains both.
 catalog:
-  "@sigx/reactivity": ^1.0.0
-  "@sigx/runtime-core": ^1.0.0
-  "@sigx/server-renderer": ^1.0.0
-  "@sigx/vite": ^1.0.0
-  "sigx": ^1.0.0
+  "@sigx/reactivity": ^1.1.0
+  "@sigx/runtime-core": ^1.1.0
+  "@sigx/server-renderer": ^1.1.0
+  "@sigx/vite": ^1.1.0
+  "sigx": ^1.1.0

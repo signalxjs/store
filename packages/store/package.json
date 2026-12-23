@@ -63,7 +63,7 @@
         "access": "public"
     },
     "peerDependencies": {
-        "@sigx/reactivity": "catalog:",
-        "@sigx/runtime-core": "catalog:"
+        "@sigx/reactivity": "^1.0.0",
+        "@sigx/runtime-core": "^1.0.0"
     }
 }
